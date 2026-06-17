@@ -1,0 +1,15 @@
+[package]
+name = "port-desk"
+version = "0.1.0"
+edition = "2024"
+description = "Port Desk"
+license = "MIT"
+authors = ["w-23-tungsten"]
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
